@@ -1,0 +1,58 @@
+<h1>Task Manager</h1>
+
+<form action="/tasks"method="POST">
+    <input type="text"name="title"placeholder="Enter Task title">
+    <label>Description:</label>
+   <input  type="text" name="description"placeholder="Enter Task description">
+    <label>Status:</label>
+    <select name="status">
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+        
+    </select>
+    <label>Priority:</label>
+    <select name="priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+    </select>
+     <label>Category:</label>
+    <select name="category">
+        <option value="Study">Study</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+    </select>
+ 
+    <button type="submit">Add Task  
+
+    </button>
+
+    
+
+</form>
+    
+    <a style="text-decoration:none;color:black;border:1px solid rgb(48, 35, 163);background-color:rgb(228, 129, 129);padding:5px 5px;"href="/tasks/status">Show status</a>
+<a style="text-decoration:none;color:black;border:1px solid rgb(48, 35, 163);background-color:rgb(106, 177, 109);padding:5px 5px; "href="/tasks">Show All tasks</a>
+   <a style="text-decoration:none;color:black;border:1px solid rgb(231, 66, 66);background-color:rgb(173, 245, 159);padding:5px 5px;" href="/tasks/stats">View Statistics</a>
+<a style="text-decoration:none;color:black;border:1px solid rgb(146, 62, 29);background-color:rgb(240, 237, 76);padding:5px 5px;" href="/logout">Logout</a>
+<!-- <% tasks.forEach(task=> { %>
+     <h3><%= task.title %></h3>
+    <p>Description:<%=task.description  %></p>
+    <p>Status:<%=task.status  %></p>
+    <p>Priority:<%=task.priority  %></p>
+    <p>Category:<%=task.category  %></p>
+    
+<a style="text-decoration:none;color:black;border:1px solid gray;padding:3px 5px;" href="/tasks/<%=task._id %>/edit" > Edit</a>
+<br> 
+<br>
+ 
+<form action ="/tasks/<%=task._id %>/delete"method="POST">
+        <button type="submit">Delete
+        </button>
+        
+    </form>
+
+   
+
+ 
+<% }) %> -->
